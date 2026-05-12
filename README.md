@@ -1,16 +1,52 @@
-# React + Vite
+# 🌟 LuminaShop — Modern E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![LuminaShop Banner](https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop)
 
-Currently, two official plugins are available:
+LuminaShop is a premium, fully responsive online shopping experience built with the modern web stack. It features a sleek design, smooth animations, and a functional shopping cart system.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- 📱 **Fully Responsive**: Optimized for Mobile, Tablet, and Desktop.
+- 🛒 **Shopping Cart**: Add/Remove items, update quantities, and persistent state using LocalStorage.
+- 🔍 **Product Management**: Category-based filtering and sorting functionality.
+- ⚡ **Lightning Fast**: Built with Vite for near-instant load times.
+- 🎭 **Smooth Animations**: Interactive UI elements powered by Framer Motion.
+- 🔐 **Auth UI**: Professional Login and Registration page templates.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend**: React.js 19
+- **Bundler**: Vite 8
+- **Styling**: Tailwind CSS v4
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Routing**: React Router DOM
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AreebaZahid561/lumina-shop-ecommerce.git
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📸 Screenshots
+*(Add your screenshots here after deploying!)*
+
+## 🤝 Contributing
+Contributions are welcome! Feel free to open an issue or submit a pull request.
+
+---
+Made with ❤️ by [Areeba](https://github.com/AreebaZahid561)
